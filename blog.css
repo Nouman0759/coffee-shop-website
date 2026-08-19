@@ -1,24 +1,28 @@
 /* =========================
    BLOG HERO
+   NOTE: classes below are prefixed "blog-" so they no longer
+   collide with the shared nav/logo/hero-overlay styles in
+   styles.css. This page intentionally uses a centered, contained
+   nav layout instead of the full-width one on the home page.
 ========================= */
 
 .blog-hero {
     position: relative;
     min-height: 620px;
-    background-image: url("hero-bg.png");
+    background-image: url("assests/hero-bg.png");
     background-size: cover;
     background-position: center;
     color: #fff;
     overflow: hidden;
 }
 
-.hero-overlay {
+.blog-hero-overlay {
     position: absolute;
     inset: 0;
     background: rgba(0, 0, 0, 0.48);
 }
 
-.navbar {
+.blog-navbar {
     position: relative;
     z-index: 2;
     width: 90%;
@@ -31,37 +35,37 @@
     align-items: center;
 }
 
-.logo {
+.blog-logo {
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.logo-icon {
+.blog-logo-icon {
     width: 52px;
     height: 52px;
     object-fit: contain;
 }
 
-.logo-text {
+.blog-logo-text {
     display: flex;
     flex-direction: column;
 }
 
-.logo-title {
+.blog-logo-title {
     font-family: "Playfair Display", serif;
     font-size: 22px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
-.logo-subtitle {
+.blog-logo-subtitle {
     font-size: 9px;
     letter-spacing: 3px;
     margin-top: 2px;
 }
 
-.nav-links {
+.blog-nav-links {
     display: flex;
     align-items: center;
     gap: 38px;
@@ -70,7 +74,7 @@
     padding: 0;
 }
 
-.nav-links a {
+.blog-nav-links a {
     color: #fff;
     text-decoration: none;
     font-size: 14px;
@@ -78,8 +82,8 @@
     transition: 0.3s ease;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
+.blog-nav-links a:hover,
+.blog-nav-links a.active {
     color: #d8a36b;
 }
 
@@ -222,7 +226,7 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
-    .navbar {
+    .blog-navbar {
         flex-direction: column;
         gap: 25px;
     }
@@ -247,13 +251,13 @@
         min-height: 600px;
     }
 
-    .nav-links {
+    .blog-nav-links {
         gap: 18px;
         flex-wrap: wrap;
         justify-content: center;
     }
 
-    .nav-links a {
+    .blog-nav-links a {
         font-size: 12px;
     }
 
