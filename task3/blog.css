@@ -10,7 +10,7 @@
 .blog-hero {
     position: relative;
     min-height: 480px;
-    background-image: url("assests/hero-bg.png");
+    background-image: url("../assests/hero-bg.png");
     background-size: cover;
     background-position: center;
     color: #fff;
